@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-Commerce Platform — Ali Hassan</title>
+  <meta name="description" content="Full-stack e-commerce platform with product management, secure payments, and admin dashboard." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <!-- PROJECT HERO -->
+  <section class="proj-hero">
+    <div class="proj-hero-bg"></div>
+    <div class="proj-hero-glyph">🛒</div>
+    <div class="container">
+      <div class="proj-hero-content">
+        <div class="proj-breadcrumb reveal">
+          <a href="index.html">Home</a>
+          <span class="sep">/</span>
+          <a href="index.html#projects">Projects</a>
+          <span class="sep">/</span>
+          <span>E-Commerce Platform</span>
+        </div>
+        <div class="proj-num-label reveal reveal-delay-1">Project #02</div>
+        <h1 class="reveal reveal-delay-2">
+          E-Commerce <em>Platform</em>
+        </h1>
+        <p style="max-width:620px;font-size:1.05rem;line-height:1.8;" class="reveal reveal-delay-2">
+          A complete online shopping solution featuring product browsing, real-time pricing, cart system, secure checkout, and order management. Includes admin dashboard for inventory, orders, and customer management.
+        </p>
+        <div class="proj-tag-row reveal reveal-delay-3">
+          <span class="proj-tag">HTML</span>
+          <span class="proj-tag">CSS</span>
+          <span class="proj-tag">Bootstrap</span>
+          <span class="proj-tag">Javascript</span>
+          <span class="proj-tag">jQuery</span>
+          <span class="proj-tag">Ajax</span>
+          <span class="proj-tag">PHP</span>
+          <span class="proj-tag">MySQL</span>
+          <span class="proj-tag">MongoDB</span>
+          <span class="proj-tag">Elasticsearch</span>
+        </div>
+        <div class="proj-hero-meta reveal reveal-delay-4">
+          <div class="proj-meta-item">
+            <div class="proj-meta-label">Category</div>
+            <div class="proj-meta-value">Full Stack Web App</div>
+          </div>
+          <div class="proj-meta-item">
+            <div class="proj-meta-label">Role</div>
+            <div class="proj-meta-value">Team Member</div>
+          </div>
+          <div class="proj-meta-item">
+            <div class="proj-meta-label">Status</div>
+            <div class="proj-meta-value" style="color:var(--cyan);">✓ Deployed</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MOCKUP -->
+  <div class="proj-mockup-section">
+    <div class="container">
+      <div class="proj-mockup-wrap reveal">
+        <div class="browser-bar">
+          <div class="browser-dots">
+            <span class="d-red"></span>
+            <span class="d-yellow"></span>
+            <span class="d-green"></span>
+          </div>
+          <a href="https://doduae.com" target="_blank" rel="noopener" class="browser-url-link">https://doduae.com</a>
+        </div>
+        <!-- UI Mockup -->
+        <div class="proj-screen">
+          <img id="projImage" src="media/doduae/home.webp" class="main-img">          
+        </div>  
+        <div class="slider-controls">
+          <button onclick="prevImage()">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+
+          <button onclick="nextImage()">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M9 6L15 12L9 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- HIGHLIGHTS STRIP -->
+  <div class="proj-highlights">
+    <div class="container">
+      <div class="section-label reveal">// project outcomes</div>
+      <div class="highlights-grid">
+        <div class="highlight-card reveal">
+          <div class="highlight-icon">📦</div>
+          <div class="highlight-num">10000+</div>
+          <div class="highlight-label">Products Managed</div>
+        </div>
+        <div class="highlight-card reveal reveal-delay-1">
+          <div class="highlight-icon">💳</div>
+          <div class="highlight-num">99.9%</div>
+          <div class="highlight-label">Payment Uptime</div>
+        </div>
+        <div class="highlight-card reveal reveal-delay-2">
+          <div class="highlight-icon">⚡</div>
+          <div class="highlight-num">&lt;1.2s</div>
+          <div class="highlight-label">Page Load Time</div>
+        </div>
+        <div class="highlight-card reveal reveal-delay-3">
+          <div class="highlight-icon">🔐</div>
+          <div class="highlight-num">A+</div>
+          <div class="highlight-label">Security Grade</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT + SIDEBAR -->
+  <section class="proj-content">
+    <div class="container">
+      <div class="proj-content-grid">
+
+        <!-- Left: main case study -->
+        <!-- <div>
+          <div class="content-block reveal">
+            <div class="section-label">// overview</div>
+            <h2>Project <em>Overview</em></h2>
+            <p>
+              This e-commerce platform was built to solve a real problem: a small-to-medium retail business needed to move from a manual order-management process to a fully automated online store. The requirements included a public-facing storefront, a secure payment gateway, real-time inventory, and a robust admin panel.
+            </p>
+            <p>
+              The project was designed and developed from scratch over three months, with a React frontend consuming a Laravel REST API backend, all containerised with Docker and deployed on a cloud VPS.
+            </p>
+          </div>
+
+          <div class="content-block reveal">
+            <div class="section-label">// key features</div>
+            <h2>What Was <em>Built</em></h2>
+            <ul class="feature-list">
+              <li>Full product catalogue with categories, filters, search, and pagination</li>
+              <li>Stripe-integrated checkout with secure tokenised card payments</li>
+              <li>User authentication with JWT — register, login, password reset via email</li>
+              <li>Admin dashboard: add/edit/delete products, manage orders, view analytics</li>
+              <li>Real-time inventory tracking — out-of-stock auto-disables purchase buttons</li>
+              <li>Order history and tracking page for logged-in customers</li>
+              <li>Wishlist and cart persistence using localStorage + database sync</li>
+              <li>Discount coupon engine with percentage and fixed-amount support</li>
+              <li>Email notifications (order confirmation, dispatch, password reset) via Mailgun</li>
+              <li>Responsive design — fully usable on mobile, tablet, and desktop</li>
+            </ul>
+          </div>
+
+          <div class="content-block reveal">
+            <div class="section-label">// challenges</div>
+            <h2>Technical <em>Challenges</em></h2>
+            <p>
+              One of the main challenges was designing a reliable workflow for handling price requests and order confirmations without a traditional cart system. Since multiple users could request the same product simultaneously, it was important to ensure accurate inventory handling and avoid conflicts. This was addressed using controlled request processing, database-level constraints, and queued job handling to manage stock updates only after successful Stripe checkout confirmation.
+            </p>
+            <p>
+              Another challenge was maintaining frontend performance while displaying a large product catalogue. This was optimised through server-side pagination, efficient query handling, and lazy loading of product images using modern browser APIs, ensuring a smooth and responsive user experience across all devices.
+            </p>            
+          </div>          
+
+          <div class="content-block reveal">
+            <div class="section-label">// architecture</div>
+            <h2>System <em>Architecture</em></h2>
+            <p>
+              The application follows a clean separation-of-concerns architecture: a stateless Laravel API handles all business logic and data access, while the React SPA handles rendering and user interactions. Nginx acts as a reverse proxy, routing API requests and serving the compiled React build from the same domain.
+            </p>
+            <ul class="feature-list">
+              <li>PHP API with Service layer</li>
+              <li>jQuery for server state management</li>
+              <li>MySQL for relational data (products, orders, users, customers, api for androids and ios, hawavi)</li>
+              <li></li>
+              <li></li>
+              <li></li>
+            </ul>
+          </div>
+        </div> -->
+        <div>
+          <div class="content-block reveal">
+            <div class="section-label">// overview</div>
+            <h2>Project <em>Overview</em></h2>
+            <p>
+              The DODUAE e-commerce platform is a large-scale retail system designed to handle high-volume online sales, multi-role operations, and seamless integration with mobile applications. The platform supports a complete digital commerce ecosystem including storefront, order management, supplier coordination, and internal business operations.
+            </p>
+            <p>
+              As part of a team of 10 developers, I contributed to the development and maintenance of both frontend and backend systems using OpenCart and custom PHP solutions. The platform also powers Android and iOS applications through API integrations, ensuring a consistent and scalable experience across web and mobile.
+            </p>
+          </div>
+
+          <div class="content-block reveal">
+            <div class="section-label">// key features</div>
+            <h2>What Was <em>Built</em></h2>
+            <ul class="feature-list">
+              <li>Full-scale e-commerce platform built on OpenCart with extensive customisation</li>
+              <li>Advanced product catalogue with categories, attributes, sizes, colors, and reviews</li>
+              <li>Elasticsearch-powered search with analytics for trending and high-conversion products</li>
+              <li>Custom One-Page Checkout and Guest Checkout systems for improved user experience</li>
+              <li>Purchase Order Management System for suppliers and internal teams</li>
+              <li>Multiple role-based dashboards (Admin, Customer Service, Marketing, Seller, Supplier, POS, Accounts, Warehouse, etc.)</li>
+              <li>Graphical dashboards for sales analytics, trends, and performance tracking</li>
+              <li>Dynamic size chart system with category-specific and product-specific configurations</li>
+              <li>Seller document management system with expiry tracking and automated notifications</li>
+              <li>Custom email template system for marketing and transactional communication</li>
+              <li>Integration with WhatsApp and Email APIs for real-time order notifications</li>
+              <li>RESTful APIs for Android and iOS mobile app integration</li>
+              <li>POS system integration for managing in-store and online sales data</li>
+            </ul>
+          </div>
+
+          <div class="content-block reveal">
+            <div class="section-label">// challenges</div>
+            <h2>Technical <em>Challenges</em></h2>
+            <p>
+              One of the biggest challenges was maintaining a unified backend system that supports multiple platforms, including the website and mobile applications (Android and iOS). Ensuring data consistency, API reliability, and synchronized business logic across all platforms required careful architectural planning and continuous optimisation.
+            </p>
+            <p>
+              Another major challenge was managing a complex and evolving codebase across a team of 10 developers. This included maintaining clean coding standards, optimising database performance, and ensuring smooth coordination between multiple modules such as orders, inventory, suppliers, and dashboards used by different departments.
+            </p>
+          </div>          
+
+          <div class="content-block reveal">
+            <div class="section-label">// architecture</div>
+            <h2>System <em>Architecture</em></h2>
+            <p>
+              The system is built on a customised OpenCart architecture extended with core PHP, supporting both web and mobile ecosystems. It integrates multiple internal systems and dashboards, handling large-scale data operations and real-time business workflows across departments.
+            </p>
+            <ul class="feature-list">
+              <li>OpenCart-based architecture with extensive custom PHP module development</li>
+              <li>Frontend built using HTML, CSS, Bootstrap, JavaScript, and jQuery</li>
+              <li>MySQL database for managing products, orders, users, suppliers, and transactional data</li>
+              <li>Elasticsearch integration for advanced search and analytics</li>
+              <li>REST APIs for Android and iOS applications</li>
+              <li>Third-party integrations including payment gateways, WhatsApp API, and email services</li>
+            </ul>
+          </div>
+        </div>
+        <!-- Right: sidebar -->
+        <aside class="proj-sidebar">
+          <div class="sidebar-card reveal">
+            <h4>Tech Stack</h4>
+            <div class="sidebar-stack">
+              <span class="stack-badge">HTML</span>
+              <span class="stack-badge">CSS</span>
+              <span class="stack-badge">Bootstrap</span>
+              <span class="stack-badge">Javascript</span>
+              <span class="stack-badge">jQuery</span>
+              <span class="stack-badge">Ajax</span>
+              <span class="stack-badge">PHP</span>
+              <span class="stack-badge">MySQL</span>
+              <span class="stack-badge">MongoDB</span>
+              <span class="stack-badge">Elasticsearch</span>
+            </div>
+          </div>
+
+          <div class="sidebar-card reveal reveal-delay-1">
+            <h4>Project Details</h4>
+            <div class="sidebar-stat-row">
+              <div class="sidebar-stat">
+                <span class="sidebar-stat-key">Type</span>
+                <span class="sidebar-stat-val">Onsite Job</span>
+              </div>
+              <div class="sidebar-stat">
+                <span class="sidebar-stat-key">Role</span>
+                <span class="sidebar-stat-val">Full Stack Dev</span>
+              </div>
+              <div class="sidebar-stat">
+                <span class="sidebar-stat-key">API Endpoints</span>
+                <span class="sidebar-stat-val">100+</span>
+              </div>
+              <div class="sidebar-stat">
+                <span class="sidebar-stat-key">Test Coverage</span>
+                <span class="sidebar-stat-val">82%</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="sidebar-card reveal reveal-delay-2">
+            <h4>Links</h4>
+            <div class="sidebar-links">
+              <a href="https://doduae.com" class="sidebar-link">🔗 Live Demo</a>
+              <a href="index.html#contact" class="sidebar-link">✉️ Inquire About This</a>
+            </div>
+          </div>
+        </aside>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECT NAVIGATION -->
+  <div class="proj-nav-strip">
+    <div class="container">
+      <div class="proj-nav-inner">
+        <a href="bold-project.html" class="proj-nav-link">
+          <span class="proj-nav-arrow">←</span>
+          <div>
+            <div class="proj-nav-dir">Previous Project</div>
+            <div class="proj-nav-title">BOLD Project</div>
+          </div>
+        </a>
+        <a href="index.html#projects" class="btn btn-outline" style="flex-shrink:0;">← All Projects</a>
+        <a href="property-project.html" class="proj-nav-link" style="justify-content:flex-end;">
+          <div style="text-align:right">
+            <div class="proj-nav-dir">Next Project</div>
+            <div class="proj-nav-title">Property Management</div>
+          </div>
+          <span class="proj-nav-arrow">→</span>
+        </a>
+      </div>
+    </div>
+  </div>  
+
+  <script src="assets/components.js"></script>
+  <script>
+    initPage({ active: 'projects' });
+
+    initSlider([
+      "media/doduae/home.webp",
+      "media/doduae/categories.webp",
+      "media/doduae/product.webp",
+      "media/doduae/dod.webp",
+    ], "projImage");
+  </script>
+</body>
+</html>

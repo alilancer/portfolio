@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-Commerce Platform — Ali Hassan</title>
+  <meta name="description" content="Full-stack e-commerce platform with product management, secure payments, and admin dashboard." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <!-- PROJECT HERO -->
+  <section class="proj-hero">
+    <div class="proj-hero-bg"></div>
+    <div class="proj-hero-glyph">📩</div>
+    <div class="container">
+      <div class="proj-hero-content">
+        <div class="proj-breadcrumb reveal">
+          <a href="index.html">Home</a>
+          <span class="sep">/</span>
+          <a href="index.html#projects">Projects</a>
+          <span class="sep">/</span>
+          <span>Product Inquiry Platform</span>
+        </div>
+        <div class="proj-num-label reveal reveal-delay-1">Project #01</div>
+        <h1 class="reveal reveal-delay-2">
+          Product Inquiry <em>Platform</em>
+        </h1>
+        <p style="max-width:620px;font-size:1.05rem;line-height:1.8;" class="reveal reveal-delay-2">
+          A custom-built product inquiry system where users request pricing via email. Customers receive product details and a secure payment option after submitting a request, followed by order confirmation and processing.
+        </p>
+        <div class="proj-tag-row reveal reveal-delay-3">          
+          <span class="proj-tag">PHP Laravel</span>
+          <span class="proj-tag">Tailwind CSS</span>
+          <span class="proj-tag">MySQL</span>         
+          <span class="proj-tag">React</span>
+          <span class="proj-tag">Next.js</span>
+          <span class="proj-tag">React Hooks</span>
+          <span class="proj-tag">Axios</span>
+          <span class="proj-tag">Redis</span>
+          <span class="proj-tag">REST API</span>
+          <span class="proj-tag">Stripe API</span>
+        </div>
+        <div class="proj-hero-meta reveal reveal-delay-4">
+          <div class="proj-meta-item">
+            <div class="proj-meta-label">Category</div>
+            <div class="proj-meta-value">Full Stack Website</div>
+          </div>
+          <!-- <div class="proj-meta-item">
+            <div class="proj-meta-label">Timeline</div>
+            <div class="proj-meta-value">3 Months</div>
+          </div> -->
+          <div class="proj-meta-item">
+            <div class="proj-meta-label">Role</div>
+            <div class="proj-meta-value">Solo Developer</div>
+          </div>
+          <div class="proj-meta-item">
+            <div class="proj-meta-label">Status</div>
+            <div class="proj-meta-value" style="color:var(--cyan);">✓ Deployed</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MOCKUP -->
+  <div class="proj-mockup-section">
+    <div class="container">
+      <div class="proj-mockup-wrap reveal">
+        <div class="browser-bar">
+          <div class="browser-dots">
+            <span class="d-red"></span>
+            <span class="d-yellow"></span>
+            <span class="d-green"></span>
+          </div>
+          <a href="https://bolduae.com/en" target="_blank" rel="noopener" class="browser-url-link">https://bolduae.com/en</a>
+        </div>
+        <!-- UI Mockup -->
+        <div class="proj-screen">
+          <img id="projImage" src="media/bolduae/home-en.webp" class="main-img">          
+        </div>
+        <div class="slider-controls">
+          <button onclick="prevImage()">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+
+          <button onclick="nextImage()">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M9 6L15 12L9 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>        
+      </div>
+    </div>
+  </div>
+
+  <!-- HIGHLIGHTS STRIP -->
+  <div class="proj-highlights">
+    <div class="container">
+      <div class="section-label reveal">// project outcomes</div>
+      <div class="highlights-grid">
+        <div class="highlight-card reveal">
+          <div class="highlight-icon">📦</div>
+          <div class="highlight-num">500+</div>
+          <div class="highlight-label">Products Managed</div>
+        </div>
+        <div class="highlight-card reveal reveal-delay-1">
+          <div class="highlight-icon">💳</div>
+          <div class="highlight-num">99.9%</div>
+          <div class="highlight-label">Payment Uptime</div>
+        </div>
+        <div class="highlight-card reveal reveal-delay-2">
+          <div class="highlight-icon">⚡</div>
+          <div class="highlight-num">&lt;1.2s</div>
+          <div class="highlight-label">Page Load Time</div>
+        </div>
+        <div class="highlight-card reveal reveal-delay-3">
+          <div class="highlight-icon">🔐</div>
+          <div class="highlight-num">A+</div>
+          <div class="highlight-label">Security Grade</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT + SIDEBAR -->
+  <section class="proj-content">
+    <div class="container">
+      <div class="proj-content-grid">
+
+        <!-- Left: main case study -->
+        <div>
+          <div class="content-block reveal">
+            <div class="section-label">// overview</div>
+            <h2>Project <em>Overview</em></h2>
+            <p>
+              BOLDUAE.com was created to address a growing need for a modern, reliable online platform representing a dynamic brand in the UAE market. The goal was to deliver a fast, user-friendly website that showcases services, engages visitors, and supports seamless digital interactions.
+            </p>
+            <p>
+              The platform was designed and developed using a modern tech stack, featuring PHP Laravel for the backend and Blade for the frontend, along with a Next.js (React) dashboard for enhanced performance and SEO. It is supported by a Node.js API for additional services. The entire application is fully containerised and deployed on a scalable cloud infrastructure to ensure high availability, security, and performance.
+            </p>
+          </div>
+
+          <div class="content-block reveal">
+            <div class="section-label">// key features</div>
+            <h2>What Was <em>Built</em></h2>
+            <ul class="feature-list">
+              <li>Comprehensive product catalogue with categories, filters, search, and pagination</li>
+              <li>No direct cart or checkout — users can request pricing for selected products</li>
+              <li>Price request system — customers submit inquiries and receive customised pricing via email</li>
+              <li>Secure Stripe checkout link sent via email for completing purchases</li>
+              <li>User authentication with JWT — register, login, and password reset via email</li>
+              <li>Admin dashboard: manage products, handle price requests, generate checkout links, and track orders</li>
+              <li>Inventory management — product availability updates reflected across the platform</li>
+              <li>Email notifications (price quotation, checkout link, order confirmation, password reset)</li>
+              <li>Responsive design — fully optimised for mobile, tablet, and desktop devices</li>
+              <li>SEO optimised with server-side rendering and meta tags for better search engine visibility</li>
+              <li>Create landing pages for marketing campaigns</li>
+              <li>Create email templates for marketing campaigns</li>
+            </ul>
+          </div>
+
+          <div class="content-block reveal">
+            <div class="section-label">// challenges</div>
+            <h2>Technical <em>Challenges</em></h2>
+            <p>
+              One of the main challenges was designing a reliable workflow for handling price requests and order confirmations without a traditional cart system. Since multiple users could request the same product simultaneously, it was important to ensure accurate inventory handling and avoid conflicts. This was addressed using controlled request processing, database-level constraints, and queued job handling to manage stock updates only after successful Stripe checkout confirmation.
+            </p>
+            <p>
+              Another challenge was maintaining frontend performance while displaying a large product catalogue. This was optimised through server-side pagination, efficient query handling, and lazy loading of product images using modern browser APIs, ensuring a smooth and responsive user experience across all devices.
+            </p>            
+          </div>
+
+          <div class="content-block reveal">
+            <div class="section-label">// architecture</div>
+            <h2>System <em>Architecture</em></h2>
+            <p>
+              The application follows a clean and modular architecture, combining Laravel’s server-rendered frontend with a modern JavaScript dashboard. The core website is built using Laravel and Blade, handling business logic, product rendering, and user interactions, while a separate Next.js (React) dashboard provides an enhanced interface for administration and operations. Nginx is used as a reverse proxy, efficiently serving requests and ensuring smooth communication between services.
+            </p>
+            <ul class="feature-list">
+              <li>Laravel backend with structured architecture using Service and Repository patterns</li>
+              <li>Blade-based frontend for fast, SEO-friendly rendering of the main website</li>
+              <li>Next.js (React) dashboard for admin operations and advanced interactions</li>
+              <li>MySQL for managing relational data (products, users, requests, and orders)</li>
+              <li>Queue-based processing for handling price requests, emails, and order confirmations</li>
+              <li>Integration with Stripe for secure payment processing via generated checkout links</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Right: sidebar -->
+        <aside class="proj-sidebar">
+          <div class="sidebar-card reveal">
+            <h4>Tech Stack</h4>
+            <div class="sidebar-stack">
+              <span class="stack-badge">PHP Laravel</span>
+              <span class="stack-badge">Tailwind CSS</span>
+              <span class="stack-badge">MySQL</span>         
+              <span class="stack-badge">React</span>
+              <span class="stack-badge">Next.js</span>
+              <span class="stack-badge">React Hooks</span>
+              <span class="stack-badge">Axios</span>
+              <span class="stack-badge">Redis</span>
+              <span class="stack-badge">REST API</span>
+              <span class="stack-badge">Stripe API</span>
+            </div>
+          </div>
+
+          <div class="sidebar-card reveal reveal-delay-1">
+            <h4>Project Details</h4>
+            <div class="sidebar-stat-row">
+              <div class="sidebar-stat">
+                <span class="sidebar-stat-key">Type</span>
+                <span class="sidebar-stat-val">Onsite Job</span>
+              </div>
+              <div class="sidebar-stat">
+                <span class="sidebar-stat-key">Role</span>
+                <span class="sidebar-stat-val">Full Stack Dev</span>
+              </div>
+              <div class="sidebar-stat">
+                <span class="sidebar-stat-key">API Endpoints</span>
+                <span class="sidebar-stat-val">40+</span>
+              </div>
+              <div class="sidebar-stat">
+                <span class="sidebar-stat-key">Test Coverage</span>
+                <span class="sidebar-stat-val">82%</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="sidebar-card reveal reveal-delay-2">
+            <h4>Links</h4>
+            <div class="sidebar-links">
+              <a href="https://bolduae.com/en" class="sidebar-link">🔗 Live Demo</a>
+              <a href="index.html#contact" class="sidebar-link">✉️ Inquire About This</a>
+            </div>
+          </div>
+        </aside>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECT NAVIGATION -->
+  <div class="proj-nav-strip">
+    <div class="container">
+      <div class="proj-nav-inner">
+        <div style="flex:1"></div>
+        <a href="index.html#projects" class="btn btn-outline proj-nav-back" style="flex-shrink:0;">
+          ← Back to All Projects
+        </a>
+        <a href="dod-project.html" class="proj-nav-link next">
+          <div style="text-align:right">
+            <div class="proj-nav-dir">Next Project</div>
+            <div class="proj-nav-title">DOD Project</div>
+          </div>
+          <span class="proj-nav-arrow">→</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/components.js"></script>
+  <script>
+    initPage({ active: 'projects' });
+    initSlider([
+      "media/bolduae/home-en.webp",
+      "media/bolduae/home-ar.webp",
+      "media/bolduae/categories.webp",
+      "media/bolduae/product-details.webp",
+      "media/bolduae/landing-en.webp",
+      "media/bolduae/landing-ar.webp",
+      "media/bolduae/main.webp",
+      "media/bolduae/listing.webp",
+      "media/bolduae/form.webp",
+      "media/bolduae/leads.webp",
+    ], "projImage");
+  </script>
+</body>
+</html>

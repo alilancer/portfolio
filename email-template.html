@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Email Templates — Ali Hassan</title>
+  <meta name="description" content="A collection of responsive and visually appealing email templates for various use cases." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html" onclick="closeMobile()">Home</a>
+    <a href="index.html#projects" onclick="closeMobile()">Projects</a>
+    <a href="index.html#about" onclick="closeMobile()">About</a>
+    <a href="index.html#contact" onclick="closeMobile()">Contact</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="proj-hero">
+    <div class="proj-hero-bg"></div>
+    <div class="proj-hero-glyph">✉️</div>
+    <div class="container">
+      <div class="proj-hero-content">
+        <div class="proj-breadcrumb reveal">
+          <a href="index.html">Home</a><span>/</span>
+          <a href="index.html#projects">Projects</a><span>/</span>
+          <span>Email Templates</span>
+        </div>
+        <div class="proj-num-label reveal reveal-delay-1">Project #05</div>
+        <h1 class="reveal reveal-delay-2">Email Templates</h1>
+        <p style="max-width:620px;font-size:1.05rem;line-height:1.8;" class="reveal reveal-delay-2">
+          A collection of responsive and visually appealing email templates designed for various use cases, including newsletters, promotional campaigns, and transactional emails — all crafted with best practices for optimal rendering across email clients.
+        </p>
+        <div class="proj-tag-row reveal reveal-delay-3">
+          <span class="proj-tag">HTML</span>
+          <span class="proj-tag">CSS</span>
+        </div>
+        <div class="proj-hero-meta reveal reveal-delay-4">
+          <div class="proj-meta-item">
+            <div class="proj-meta-label">Category</div>
+            <div class="proj-meta-value">Email Marketing</div>
+          </div>
+          <div class="proj-meta-item">
+            <div class="proj-meta-label">Role</div>
+            <div class="proj-meta-value">Solo Developer</div>
+          </div>
+          <div class="proj-meta-item">
+            <div class="proj-meta-label">Status</div>
+            <div class="proj-meta-value" style="color:var(--cyan);">✓ Deployed</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MOCKUP -->
+  <div class="proj-mockup-section">
+    <div class="container">
+      <div class="proj-mockup-wrap reveal">
+        <div class="browser-bar">
+          <div class="browser-dots">
+            <span class="d-red"></span><span class="d-yellow"></span><span class="d-green"></span>
+          </div>
+        </div>
+        <!-- UI Mockup -->
+        <div class="proj-screen">
+          <img id="projImage" src="media/emails-template/bold.webp" class="main-img">          
+        </div>
+        <div class="slider-controls">
+          <button onclick="prevImage()">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+
+          <button onclick="nextImage()">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M9 6L15 12L9 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>          
+      </div>
+    </div>
+  </div>
+
+  <!-- HIGHLIGHTS -->
+<div class="proj-highlights">
+  <div class="container">
+    <div class="section-label reveal">// project outcomes</div>
+    <div class="highlights-grid">
+      <div class="highlight-card reveal"><div class="highlight-icon">📧</div><div class="highlight-num">All Major</div><div class="highlight-label">Email Client Compatible</div></div>
+      <div class="highlight-card reveal reveal-delay-1"><div class="highlight-icon">📱</div><div class="highlight-num">100%</div><div class="highlight-label">Responsive Design</div></div>
+      <div class="highlight-card reveal reveal-delay-2"><div class="highlight-icon">🎯</div><div class="highlight-num">Tested</div><div class="highlight-label">Cross-Client Rendering</div></div>
+      <div class="highlight-card reveal reveal-delay-3"><div class="highlight-icon">⚙️</div><div class="highlight-num">Optimized</div><div class="highlight-label">Lightweight HTML & Inline CSS</div></div>
+    </div>
+  </div>
+</div>
+
+  <!-- CONTENT -->
+  <section class="proj-content">
+    <div class="container">
+      <div class="proj-content-grid">
+        <div>
+          <div class="content-block reveal">
+            <div class="section-label">// overview</div>
+            <h2>Project <em>Overview</em></h2>
+            <p>
+              This project focuses on building high-quality, production-ready email templates designed for marketing campaigns and transactional use cases. The goal was to create visually consistent, responsive emails that render reliably across all major email clients.
+            </p>
+            <p>
+              The templates are built using semantic HTML with fully inlined CSS, ensuring maximum compatibility with clients like Gmail, Outlook, and Apple Mail. Special attention was given to layout stability, accessibility, and performance.
+            </p>
+          </div>
+
+          <div class="content-block reveal">
+            <div class="section-label">// key features</div>
+            <h2>What Was <em>Built</em></h2>
+            <ul class="feature-list">
+              <li>Fully responsive email layouts optimised for mobile, tablet, and desktop</li>
+              <li>Cross-client compatibility (Gmail, Outlook, Apple Mail, Yahoo Mail)</li>
+              <li>Table-based layout structure for maximum rendering reliability</li>
+              <li>Inline CSS styling to support restrictive email clients</li>
+              <li>Reusable modular components (headers, footers, CTA sections, product blocks)</li>
+              <li>Bulletproof buttons and fallback-safe typography</li>
+              <li>Dark mode-friendly design considerations</li>
+              <li>Optimised image handling with proper alt text for accessibility</li>
+              <li>Tested across multiple devices and email testing tools</li>
+              <li>Lightweight code for faster load and better deliverability</li>
+            </ul>
+          </div>
+
+          <div class="content-block reveal">
+            <div class="section-label">// email architecture</div>
+            <h2>Email <em>Structure</em></h2>
+            <p>
+              The templates are built using a hybrid approach combining table-based layouts and fluid design techniques. This ensures consistent rendering even in legacy clients like Microsoft Outlook, which rely on older rendering engines.
+            </p>
+            <p>
+              Styles are applied inline to avoid stripping by email clients, and fallback techniques are used for fonts, spacing, and buttons. Each component is carefully structured to degrade gracefully while maintaining visual integrity across platforms.
+            </p>
+          </div>
+        </div>
+        <aside class="proj-sidebar">
+          <div class="sidebar-card reveal">
+            <h4>Tech Stack</h4>
+            <div class="sidebar-stack">
+              <span class="stack-badge">HTML</span>
+              <span class="stack-badge">CSS</span>
+            </div>
+          </div>
+          <div class="sidebar-card reveal reveal-delay-1">
+            <h4>Project Details</h4>
+            <div class="sidebar-stat-row">
+              <div class="sidebar-stat"><span class="sidebar-stat-key">Type</span><span class="sidebar-stat-val">Email Marketing Temp</span></div>
+              <div class="sidebar-stat"><span class="sidebar-stat-key">Role</span><span class="sidebar-stat-val">Full Stack Dev</span></div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECT NAVIGATION -->
+  <div class="proj-nav-strip">
+    <div class="container">
+      <div class="proj-nav-inner">
+        <a href="dbc-project.html" class="proj-nav-link">
+          <span class="proj-nav-arrow">←</span>
+          <div>
+            <div class="proj-nav-dir">Previous Project</div>
+            <div class="proj-nav-title">DBChoice Project</div>
+          </div>
+        </a>
+        <a href="index.html#projects" class="btn btn-outline" style="flex-shrink:0;">← All Projects</a>
+        <a href="dafa-project.html" class="proj-nav-link" style="justify-content:flex-end;">
+          <div style="text-align:right">
+            <div class="proj-nav-dir">Next Project</div>
+            <div class="proj-nav-title">DAFA Project</div>
+          </div>
+          <span class="proj-nav-arrow">→</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/components.js"></script>
+  <script>
+    initPage({ active: 'projects' });
+
+    initSlider([
+        "media/emails-template/bold.webp",
+        "media/emails-template/dod.webp",
+        "media/emails-template/bold1.webp",
+        "media/emails-template/bold2.webp",
+    ], "projImage");
+  </script>
+</body>
+</html>

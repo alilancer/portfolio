@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-Commerce Platform — Ali Hassan</title>
+  <meta name="description" content="Full-stack e-commerce platform with product management, secure payments, and admin dashboard." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <!-- PROJECT HERO -->
+  <section class="proj-hero">
+    <div class="proj-hero-bg"></div>
+    <div class="proj-hero-glyph">🛒</div>
+    <div class="container">
+      <div class="proj-hero-content">
+        <div class="proj-breadcrumb reveal">
+          <a href="index.html">Home</a>
+          <span class="sep">/</span>
+          <a href="index.html#projects">Projects</a>
+          <span class="sep">/</span>
+          <span>E-Commerce Platform</span>
+        </div>
+        <div class="proj-num-label reveal reveal-delay-1">Project #06</div>
+        <h1 class="reveal reveal-delay-2">
+          E-Commerce <em>Platform</em>
+        </h1>
+        <p style="max-width:620px;font-size:1.05rem;line-height:1.8;" class="reveal reveal-delay-2">
+          A scalable full-stack e-commerce platform featuring product management, secure payment processing, and a comprehensive admin dashboard — built for real business operations.
+        </p>
+        <div class="proj-tag-row reveal reveal-delay-3">
+          <span class="proj-tag">PHP Laravel</span>
+          <span class="proj-tag">Tailwind CSS</span>
+          <span class="proj-tag">Javascript</span>
+          <span class="proj-tag">jQuery</span>          
+          <span class="proj-tag">MySQL</span>
+          <span class="proj-tag">Stripe API</span>
+        </div>
+        <div class="proj-hero-meta reveal reveal-delay-4">
+          <div class="proj-meta-item">
+            <div class="proj-meta-label">Category</div>
+            <div class="proj-meta-value">Full Stack Web App</div>
+          </div>
+          <div class="proj-meta-item">
+            <div class="proj-meta-label">Role</div>
+            <div class="proj-meta-value">Solo Developer</div>
+          </div>
+          <div class="proj-meta-item">
+            <div class="proj-meta-label">Status</div>
+            <div class="proj-meta-value" style="color:var(--cyan);">Development</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MOCKUP -->
+  <div class="proj-mockup-section">
+    <div class="container">
+      <div class="proj-mockup-wrap reveal">
+        <div class="browser-bar">
+          <div class="browser-dots">
+            <span class="d-red"></span>
+            <span class="d-yellow"></span>
+            <span class="d-green"></span>
+          </div>          
+        </div>
+        <!-- UI Mockup -->
+        <div class="proj-screen">
+          <img id="projImage" src="media/dafahome/home.webp" class="main-img">          
+        </div>
+        <div class="slider-controls">
+          <button onclick="prevImage()">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+
+          <button onclick="nextImage()">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M9 6L15 12L9 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div> 
+      </div>
+    </div>
+  </div>
+
+  <!-- HIGHLIGHTS STRIP -->
+  <div class="proj-highlights">
+    <div class="container">
+      <div class="section-label reveal">// project outcomes</div>
+      <div class="highlights-grid">
+        <div class="highlight-card reveal">
+          <div class="highlight-icon">📦</div>
+          <div class="highlight-num">200+</div>
+          <div class="highlight-label">Products Managed</div>
+        </div>
+        <div class="highlight-card reveal reveal-delay-1">
+          <div class="highlight-icon">💳</div>
+          <div class="highlight-num">99.9%</div>
+          <div class="highlight-label">Payment Uptime</div>
+        </div>
+        <div class="highlight-card reveal reveal-delay-2">
+          <div class="highlight-icon">⚡</div>
+          <div class="highlight-num">&lt;1.2s</div>
+          <div class="highlight-label">Page Load Time</div>
+        </div>
+        <div class="highlight-card reveal reveal-delay-3">
+          <div class="highlight-icon">🔐</div>
+          <div class="highlight-num">A+</div>
+          <div class="highlight-label">Security Grade</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT + SIDEBAR -->
+  <section class="proj-content">
+    <div class="container">
+      <div class="proj-content-grid">
+        <!-- Left: main case study -->
+        <div>
+          <div class="content-block reveal">
+            <div class="section-label">// overview</div>
+            <h2>Project <em>Overview</em></h2>
+            <p>
+              This e-commerce platform was built for a retail business transitioning from manual order handling to a fully digital storefront. The objective was to create a reliable, scalable solution for managing products, processing orders, and improving the overall customer shopping experience.
+            </p>
+            <p>
+              The application was developed using Laravel for backend logic and Blade templates with Tailwind CSS for the frontend. The focus was on clean UI, fast performance, and maintainable code structure.
+            </p>
+          </div>
+
+          <div class="content-block reveal">
+            <div class="section-label">// key features</div>
+            <h2>What Was <em>Built</em></h2>
+            <ul class="feature-list">
+              <li>Dynamic product catalogue with categories, filtering, search, and pagination</li>
+              <li>Secure checkout flow with integrated payment gateway</li>
+              <li>User authentication system (registration, login, password reset)</li>
+              <li>Admin panel for managing products, orders, users, and inventory</li>
+              <li>Inventory management with automatic stock updates</li>
+              <li>Shopping cart with session-based persistence</li>
+              <li>Order history and status tracking for customers</li>
+              <li>Discount and coupon system</li>
+              <li>Email notifications for orders and account actions</li>
+              <li>Fully responsive UI built with Tailwind CSS</li>
+            </ul>
+          </div>
+
+          <div class="content-block reveal">
+            <div class="section-label">// challenges</div>
+            <h2>Technical <em>Challenges</em></h2>
+            <p>
+              One of the main challenges was ensuring accurate inventory handling during concurrent purchases. This was addressed using database transactions and Laravel’s built-in mechanisms to maintain data consistency and prevent overselling.
+            </p>
+            <p>
+              Another challenge was building a clean and scalable admin interface. This was solved by structuring the application using Laravel’s MVC pattern, keeping business logic separate from presentation and making future updates easier to manage.
+            </p>
+          </div>
+
+          <div class="content-block reveal">
+            <div class="section-label">// architecture</div>
+            <h2>System <em>Architecture</em></h2>
+            <p>
+              The application follows a monolithic MVC architecture using Laravel. Blade templating is used for rendering views, while Tailwind CSS ensures a consistent and responsive design system across the platform.
+            </p>
+            <ul class="feature-list">
+              <li>Laravel MVC structure for clear separation of concerns</li>
+              <li>Blade templating engine for dynamic server-side rendering</li>
+              <li>MySQL database for managing products, users, and orders</li>
+              <li>Laravel Eloquent ORM for efficient database interactions</li>
+              <li>Form validation and security handled via Laravel built-in features</li>
+              <li>RESTful routing for clean and maintainable endpoints</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Right: sidebar -->
+        <aside class="proj-sidebar">
+          <div class="sidebar-card reveal">
+            <h4>Tech Stack</h4>
+            <div class="sidebar-stack">
+              <span class="stack-badge">Laravel</span>
+              <span class="stack-badge">PHP</span>
+              <span class="stack-badge">Blade</span>
+              <span class="stack-badge">Tailwind CSS</span>
+              <span class="stack-badge">MySQL</span>
+              <span class="stack-badge">JavaScript</span>
+            </div>
+          </div>
+
+          <div class="sidebar-card reveal reveal-delay-1">
+            <h4>Project Details</h4>
+            <div class="sidebar-stat-row">
+              <div class="sidebar-stat">
+                <span class="sidebar-stat-key">Type</span>
+                <span class="sidebar-stat-val">Company Project</span>
+              </div>
+              <div class="sidebar-stat">
+                <span class="sidebar-stat-key">Role</span>
+                <span class="sidebar-stat-val">Full Stack Developer</span>
+              </div>
+              <div class="sidebar-stat">
+                <span class="sidebar-stat-key">Modules</span>
+                <span class="sidebar-stat-val">Products, Orders, Users</span>
+              </div>
+              <div class="sidebar-stat">
+                <span class="sidebar-stat-key">Database</span>
+                <span class="sidebar-stat-val">Relational (MySQL)</span>
+              </div>
+              <div class="sidebar-stat">
+                <span class="sidebar-stat-key">Responsive</span>
+                <span class="sidebar-stat-val">Yes</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECT NAVIGATION -->
+  <div class="proj-nav-strip">
+    <div class="container">
+      <div class="proj-nav-inner">
+        <a href="email-template.html" class="proj-nav-link">
+          <span class="proj-nav-arrow">←</span>
+          <div>
+            <div class="proj-nav-dir">Previous Project</div>
+            <div class="proj-nav-title">Email Templates</div>
+          </div>
+        </a>
+        <a href="index.html#projects" class="btn btn-outline" style="flex-shrink:0;">All Projects →</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/components.js"></script>
+  <script>
+    initPage({ active: 'projects' });
+
+    initSlider([
+        "media/dafahome/home.webp",
+        "media/dafahome/product.webp",
+        "media/dafahome/p-details.webp",
+        "media/dafahome/story.webp",
+        "media/dafahome/contact.webp",
+        "media/dafahome/faqs.webp",
+    ], "projImage");
+  </script>
+</body>
+</html>

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DBChoice — Ali Hassan</title>
+  <meta name="description" content="Modern analytics dashboard for tracking business metrics with dynamic charts and real-time data." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html" onclick="closeMobile()">Home</a>
+    <a href="index.html#projects" onclick="closeMobile()">Projects</a>
+    <a href="index.html#about" onclick="closeMobile()">About</a>
+    <a href="index.html#contact" onclick="closeMobile()">Contact</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="proj-hero">
+    <div class="proj-hero-bg"></div>
+    <div class="proj-hero-glyph">🪑</div>
+    <div class="container">
+      <div class="proj-hero-content">
+        <div class="proj-breadcrumb reveal">
+          <a href="index.html">Home</a><span>/</span>
+          <a href="index.html#projects">Projects</a><span>/</span>
+          <span>Furniture Company Profile</span>
+        </div>
+        <div class="proj-num-label reveal reveal-delay-1">Project #04</div>
+        <h1 class="reveal reveal-delay-2">Furniture & Interior Showcase <em>Platform</em></h1>
+        <p style="max-width:620px;font-size:1.05rem;line-height:1.8;" class="reveal reveal-delay-2">
+          A professional company profile and portfolio website developed for a furniture brand to showcase their product collections, craftsmanship, and business identity. The platform focuses on clean design, smooth navigation, and effective presentation of furniture categories and projects.
+        </p>
+        <div class="proj-tag-row reveal reveal-delay-3">
+          <span class="proj-tag">WordPress</span>
+          <span class="proj-tag">PHP</span>
+          <span class="proj-tag">MySQL</span>
+          <span class="proj-tag">jQuery</span>
+        </div>
+        <div class="proj-hero-meta reveal reveal-delay-4">
+          <div class="proj-meta-item">
+            <div class="proj-meta-label">Category</div>
+            <div class="proj-meta-value">Company Profile & Portfolio</div>
+          </div>
+          <div class="proj-meta-item">
+            <div class="proj-meta-label">Role</div>
+            <div class="proj-meta-value">Full Stack Developer</div>
+          </div>
+          <div class="proj-meta-item">
+            <div class="proj-meta-label">Status</div>
+            <div class="proj-meta-value" style="color:var(--cyan);">✓ Live & Maintained</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MOCKUP -->
+  <div class="proj-mockup-section">
+    <div class="container">
+      <div class="proj-mockup-wrap reveal">
+        <div class="browser-bar">
+          <div class="browser-dots">
+            <span class="d-red"></span><span class="d-yellow"></span><span class="d-green"></span>
+          </div>
+          <a href="https://dbchoice.com" target="_blank" rel="noopener" class="browser-url-link">https://dbchoice.com</a>
+        </div>
+        <!-- UI Mockup -->
+        <div class="proj-screen">
+          <img id="projImage" src="media/dbc/home.webp" class="main-img">          
+        </div>
+        <div class="slider-controls">
+          <button onclick="prevImage()">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+
+          <button onclick="nextImage()">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M9 6L15 12L9 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>  
+      </div>
+    </div>
+  </div>
+
+  <!-- HIGHLIGHTS -->
+  <div class="proj-highlights">
+    <div class="container">
+      <div class="section-label reveal">// project outcomes</div>
+      <div class="highlights-grid">
+        <div class="highlight-card reveal"><div class="highlight-icon">📈</div><div class="highlight-num">99.9%</div><div class="highlight-label">Service Uptime</div></div>
+        <div class="highlight-card reveal reveal-delay-1"><div class="highlight-icon">⚡</div><div class="highlight-num">200ms</div><div class="highlight-label">Avg. Response</div></div>
+        <div class="highlight-card reveal reveal-delay-2"><div class="highlight-icon">👥</div><div class="highlight-num">Multi</div><div class="highlight-label">Tenant Ready</div></div>
+        <div class="highlight-card reveal reveal-delay-3"><div class="highlight-icon">🔄</div><div class="highlight-num">Live</div><div class="highlight-label">Real-time Updates</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONTENT -->
+  <section class="proj-content">
+    <div class="container">
+      <div class="proj-content-grid">
+        <div>
+          <div class="content-block reveal">
+            <div class="section-label">// overview</div>
+            <h2>Project <em>Overview</em></h2>
+            <p>
+              This portfolio website was created for a contemporary furniture brand to showcase their products and company story. The goal was to transform a simple catalog into a polished, interactive web experience that highlights craftsmanship, design, and functionality.
+            </p>
+            <p>
+              The result is a modern, responsive website built with Next.js, featuring a CMS-powered backend for easy product updates, optimized images for fast loading, and smooth animations that enhance the browsing experience.
+            </p>
+          </div>
+          <div class="content-block reveal">
+            <div class="section-label">// key features</div>
+            <h2>What Was <em>Built</em></h2>
+            <ul class="feature-list">
+              <li>Interactive product catalog with high-resolution images and zoom-in details</li>
+              <li>Customizable furniture filters: type, material, color, and price range</li>
+              <li>Featured collections section to highlight seasonal or signature designs</li>
+              <li>Detailed product pages with descriptions, dimensions, and care instructions</li>
+              <li>Company story section with embedded video and gallery showcasing craftsmanship</li>
+              <li>Client testimonial carousel to reinforce trust and brand reputation</li>
+              <li>Contact form and inquiry system for custom orders or bulk requests</li>
+              <li>Responsive design for mobile, tablet, and desktop browsing</li>
+              <li>SEO-optimized content to attract new customers organically</li>
+              <li>Light/Dark mode toggle for enhanced visual comfort</li>
+            </ul>
+          </div>
+          <div class="content-block reveal">
+            <div class="section-label">// interactive experience</div>
+            <h2>Product <em>Interaction</em></h2>
+            <p>
+              The website leverages dynamic animations and hover effects to make browsing the furniture collection engaging. Users can explore products in detail without leaving the page, creating a seamless and immersive shopping experience.
+            </p>
+            <p>
+              For performance, images are optimized with lazy loading and modern formats, while the backend supports easy content management so new collections and products can be added effortlessly.
+            </p>
+          </div>
+        </div>
+
+        <aside class="proj-sidebar">
+          <div class="sidebar-card reveal">
+            <h4>Tech Stack</h4>
+            <div class="sidebar-stack">
+              <span class="stack-badge">WordPress</span>
+              <span class="stack-badge">PHP</span>
+              <span class="stack-badge">MySQL</span>
+              <span class="stack-badge">jQuery</span>
+            </div>
+          </div>
+          <div class="sidebar-card reveal reveal-delay-1">
+            <h4>Project Details</h4>
+            <div class="sidebar-stat-row">
+              <div class="sidebar-stat"><span class="sidebar-stat-key">Type</span><span class="sidebar-stat-val">Company Profile & Portfolio</span></div>
+              <div class="sidebar-stat"><span class="sidebar-stat-key">Role</span><span class="sidebar-stat-val">Full Stack Dev</span></div>
+              <div class="sidebar-stat"><span class="sidebar-stat-key">Uptme</span><span class="sidebar-stat-val">✓ 99%</span></div>
+            </div>
+          </div>
+          <div class="sidebar-card reveal reveal-delay-2">
+            <h4>Links</h4>
+            <div class="sidebar-links">
+              <a href="https://dbchoice.com" target="_blank" rel="noopener noreferrer" class="sidebar-link">🔗 Live Demo</a>
+              <a href="index.html#contact" class="sidebar-link">✉️ Inquire About This</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECT NAVIGATION -->
+  <div class="proj-nav-strip">
+    <div class="container">
+      <div class="proj-nav-inner">
+        <a href="property-project.html" class="proj-nav-link">
+          <span class="proj-nav-arrow">←</span>
+          <div>
+            <div class="proj-nav-dir">Previous Project</div>
+            <div class="proj-nav-title">Property Management</div>
+          </div>
+        </a>
+        <a href="index.html#projects" class="btn btn-outline" style="flex-shrink:0;">← All Projects</a>
+        <a href="email-template.html" class="proj-nav-link" style="justify-content:flex-end;">
+          <div style="text-align:right">
+            <div class="proj-nav-dir">Next Project</div>
+            <div class="proj-nav-title">Email Templates</div>
+          </div>
+          <span class="proj-nav-arrow">→</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/components.js"></script>
+  <script>
+    initPage({ active: 'projects' });
+
+    initSlider([
+      "media/dbc/home.webp",
+      "media/dbc/category.webp",
+      "media/dbc/product.webp",
+      "media/dbc/contact.webp",
+    ], "projImage");
+  </script>
+</body>
+</html>
